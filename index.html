@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>TechNext Presentations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap">
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:#f7f8fb;color:#14172b;font:16px/1.55 Inter,"Segoe UI",sans-serif}
+h1,h2,h3,.btn,.logo,.filters button,.stats b{font-family:"Plus Jakarta Sans","Segoe UI",sans-serif}
+.wrap{max-width:1200px;margin:auto;padding:0 24px}
+header{background:linear-gradient(120deg,#10204f,#1d3f8f 55%,#2d5fc4);color:#fff;padding:32px 0 88px}
+.logo{font-size:24px;color:#fff;text-decoration:none;font-weight:700}
+.eyebrow{font:600 28px/1 Caveat,cursive;color:#a9c8ff;margin:36px 0 8px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.08;letter-spacing:-.03em;margin:0 0 16px}
+.hero{display:flex;gap:32px;justify-content:space-between;align-items:end;flex-wrap:wrap}.hero p{max-width:560px;margin:0;color:#dce7ff}
+.stats{display:flex;gap:32px}.stats b{display:block;font-size:30px;line-height:1.1}.stats span{font-size:14px;color:#c9d9fb}
+.bar{background:#fff;border-radius:16px;box-shadow:0 10px 30px #10204f1f;padding:16px;margin-top:-44px;display:flex;gap:12px;flex-wrap:wrap}
+.bar input{flex:1 1 240px;min-width:0;font:inherit;padding:10px 14px;border:1px solid #cfd5e3;border-radius:10px;background:#fff;color:inherit}
+.filters{display:flex;gap:6px;flex-wrap:wrap}.filters button{border:0;background:#eef1f8;color:#26304f;border-radius:10px;padding:10px 14px;font-size:14px;font-weight:700;cursor:pointer}
+.filters button[aria-pressed=true]{background:#2a5fc7;color:#fff}.filters b{opacity:.75;margin-left:4px}
+section{margin:40px 0}h2{font-size:26px;margin:0;letter-spacing:-.02em}.gd{margin:4px 0 20px;color:#5a627a}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:24px}
+.card{background:#fff;border:1px solid #e2e6ef;border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.cover img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:top}.body{padding:18px;display:flex;flex-direction:column;flex:1}.body p{margin:0}
+.n{font-size:13px;color:#5a627a}h3{font-size:20px;line-height:1.25;margin:4px 0 8px}.desc{font-size:15px;color:#434b63}
+.tags{display:flex;gap:6px;flex-wrap:wrap;padding:12px 0 16px}.tags span{font-size:13px;border:1px solid #d9deea;border-radius:99px;padding:1px 10px;color:#434b63}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto!important}
+.btn{font-size:14px;font-weight:700;border:1px solid #cfd5e3;background:#fff;color:#1c2b57;border-radius:9px;padding:8px 14px;text-decoration:none;cursor:pointer}
+.btn.main{background:#2a5fc7;border-color:#2a5fc7;color:#fff}.btn:hover{border-color:#2a5fc7}
+:focus-visible{outline:3px solid #f5a524;outline-offset:2px}#none{padding:48px 0;text-align:center}
+footer{padding:24px 0 40px;color:#5a627a;font-size:14px}
+#show{position:fixed;inset:0;background:#080d1c;display:flex;flex-direction:column;z-index:9}
+#stage{flex:1;min-height:0;display:grid;place-items:center}
+#slide{width:min(100vw,calc((100dvh - 56px)*16/9));aspect-ratio:16/9;background-size:100% auto;background-repeat:no-repeat;cursor:pointer}
+#ctl{display:flex;gap:8px;align-items:center;padding:8px 12px;color:#dce7ff;font-size:14px}
+#ctl span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#ctl button{background:#1a2440;color:#fff;border:0;border-radius:8px;padding:8px 12px;font:inherit;cursor:pointer}
+#ctl button:disabled{opacity:.4;cursor:default}
+</style></head><body>
+<div id="page"><header><div class="wrap"><a class="logo" href="https://technext.asia/">TechNext</a>
+<p class="eyebrow">presentations</p><h1>6 decks, ready to present.</h1>
+<div class="hero"><p>Choose a deck and press Present. Use the arrow keys to move, F for full screen and Esc to come back here.</p>
+<div class="stats"><div><b>6</b><span>decks</span></div><div><b>52</b><span>slides</span></div></div></div></div></header>
+<main class="wrap"><div class="bar" role="search"><input id="q" type="search" placeholder="Search the decks" aria-label="Search the decks"><div class="filters"><button type="button" aria-pressed="true" data-g="">All <b>6</b></button><button type="button" aria-pressed="false" data-g="About TechNext">About TechNext <b>1</b></button><button type="button" aria-pressed="false" data-g="Odoo">Odoo <b>3</b></button><button type="button" aria-pressed="false" data-g="Client decks">Client decks <b>2</b></button></div></div>
+<section><h2>About TechNext</h2><p class="gd">Who we are and who we have worked for.</p><div class="grid">
+<article class="card" data-group="About TechNext" data-find="company profile (short) technext in five slides: who we are, the three things we do, our fourteen services and the clients we have helped. about technext odoo ai websites">
+ <a class="cover" href="#company-profile-short/1" aria-label="Present Company profile (short)"><img src="decks/company-profile-short.webp" width="1600" height="900" alt="" loading="lazy"></a>
+ <div class="body"><p class="n">5 slides</p><h3>Company profile (short)</h3><p class="desc">TechNext in five slides: who we are, the three things we do, our fourteen services and the clients we have helped.</p>
+ <p class="tags"><span>Odoo</span><span>AI</span><span>Websites</span></p>
+ <p class="acts"><a class="btn main" href="#company-profile-short/1">Present</a><a class="btn" href="decks/TechNext-Company-Profile-Short.pdf" target="_blank" rel="noopener">PDF</a><button class="btn" type="button" data-share="company-profile-short">Copy link</button></p></div>
+</article>
+</div></section>
+<section><h2>Odoo</h2><p class="gd">What Odoo does, and how it handles accounting and BIR requirements.</p><div class="grid">
+<article class="card" data-group="Odoo" data-find="what is odoo? one suite of business apps on one database: the problem it solves, the apps, one order from lead to cash, and what is new in odoo 20. odoo odoo">
+ <a class="cover" href="#what-is-odoo/1" aria-label="Present What is Odoo?"><img src="decks/what-is-odoo.webp" width="1600" height="900" alt="" loading="lazy"></a>
+ <div class="body"><p class="n">8 slides</p><h3>What is Odoo?</h3><p class="desc">One suite of business apps on one database: the problem it solves, the apps, one order from lead to cash, and what is new in Odoo 20.</p>
+ <p class="tags"><span>Odoo</span></p>
+ <p class="acts"><a class="btn main" href="#what-is-odoo/1">Present</a><a class="btn" href="decks/What-Is-Odoo.pdf" target="_blank" rel="noopener">PDF</a><button class="btn" type="button" data-share="what-is-odoo">Copy link</button></p></div>
+</article>
+<article class="card" data-group="Odoo" data-find="odoo accounting a month-end session with sample data: bank matching, bills from pdfs, reminders, the gst return and the month lock. odoo odoo accounting">
+ <a class="cover" href="#odoo-accounting/1" aria-label="Present Odoo Accounting"><img src="decks/odoo-accounting.webp" width="1600" height="900" alt="" loading="lazy"></a>
+ <div class="body"><p class="n">13 slides</p><h3>Odoo Accounting</h3><p class="desc">A month-end session with sample data: bank matching, bills from PDFs, reminders, the GST return and the month lock.</p>
+ <p class="tags"><span>Odoo</span><span>Accounting</span></p>
+ <p class="acts"><a class="btn main" href="#odoo-accounting/1">Present</a><a class="btn" href="decks/TechNext-Odoo-Accounting.pdf" target="_blank" rel="noopener">PDF</a><button class="btn" type="button" data-share="odoo-accounting">Copy link</button></p></div>
+</article>
+<article class="card" data-group="Odoo" data-find="bir cas registration process registering a computerized accounting system with the bir, step by step: the process, audit risks, penalties and yearly upkeep. odoo odoo accounting bir">
+ <a class="cover" href="#bir-cas-process/1" aria-label="Present BIR CAS registration process"><img src="decks/bir-cas-process.webp" width="1600" height="900" alt="" loading="lazy"></a>
+ <div class="body"><p class="n">8 slides</p><h3>BIR CAS registration process</h3><p class="desc">Registering a Computerized Accounting System with the BIR, step by step: the process, audit risks, penalties and yearly upkeep.</p>
+ <p class="tags"><span>Odoo</span><span>Accounting</span><span>BIR</span></p>
+ <p class="acts"><a class="btn main" href="#bir-cas-process/1">Present</a><a class="btn" href="decks/TechNext-BIR-CAS-Registration-Process.pdf" target="_blank" rel="noopener">PDF</a><button class="btn" type="button" data-share="bir-cas-process">Copy link</button></p></div>
+</article>
+</div></section>
+<section><h2>Client decks</h2><p class="gd">Project kickoffs prepared for clients.</p><div class="grid">
+<article class="card" data-group="Client decks" data-find="bof spices and flavours: project kickoff bir cas and e-invoicing powered by odoo: scope, milestones, team, communication plan, support and raci. client decks odoo bir">
+ <a class="cover" href="#bof-kickoff/1" aria-label="Present BOF Spices and Flavours: project kickoff"><img src="decks/bof-kickoff.webp" width="1600" height="900" alt="" loading="lazy"></a>
+ <div class="body"><p class="n">11 slides</p><h3>BOF Spices and Flavours: project kickoff</h3><p class="desc">BIR CAS and e-invoicing powered by Odoo: scope, milestones, team, communication plan, support and RACI.</p>
+ <p class="tags"><span>Odoo</span><span>BIR</span></p>
+ <p class="acts"><a class="btn main" href="#bof-kickoff/1">Present</a><a class="btn" href="decks/TechNext-BOF-Spices-and-Flavours-Project-Kickoff.pdf" target="_blank" rel="noopener">PDF</a><button class="btn" type="button" data-share="bof-kickoff">Copy link</button></p></div>
+</article>
+<article class="card" data-group="Client decks" data-find="hst medical: project kickoff website design and wordpress build: scope, five design rounds, the calendar, the team and the points to agree. client decks websites">
+ <a class="cover" href="#hst-medical-kickoff/1" aria-label="Present HST Medical: project kickoff"><img src="decks/hst-medical-kickoff.webp" width="1600" height="900" alt="" loading="lazy"></a>
+ <div class="body"><p class="n">7 slides</p><h3>HST Medical: project kickoff</h3><p class="desc">Website design and WordPress build: scope, five design rounds, the calendar, the team and the points to agree.</p>
+ <p class="tags"><span>Websites</span></p>
+ <p class="acts"><a class="btn main" href="#hst-medical-kickoff/1">Present</a><a class="btn" href="decks/TechNext-HST-Medical-Project-Kickoff.pdf" target="_blank" rel="noopener">PDF</a><button class="btn" type="button" data-share="hst-medical-kickoff">Copy link</button></p></div>
+</article>
+</div></section>
+<p id="none" role="status" hidden>No deck matches. Try another word or choose All.</p></main>
+<footer class="wrap">TechNext · technext.asia</footer></div>
+<div id="show" role="dialog" aria-modal="true" aria-label="Presentation" hidden><div id="stage"><div id="slide" role="img"></div></div>
+<div id="ctl"><span id="pos" aria-live="polite"></span><button id="prev" type="button">Previous</button><button id="next" type="button">Next</button><button id="full" type="button">Full screen</button><button id="close" type="button">Close</button></div></div>
+<script>
+const D=[{"slug": "company-profile-short", "title": "Company profile (short)", "n": 5}, {"slug": "what-is-odoo", "title": "What is Odoo?", "n": 8}, {"slug": "odoo-accounting", "title": "Odoo Accounting", "n": 13}, {"slug": "bir-cas-process", "title": "BIR CAS registration process", "n": 8}, {"slug": "bof-kickoff", "title": "BOF Spices and Flavours: project kickoff", "n": 11}, {"slug": "hst-medical-kickoff", "title": "HST Medical: project kickoff", "n": 7}],$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let g='',cur=null,i=1,back=null;
+function filter(){const q=$('#q').value.trim().toLowerCase().split(/\s+/);let n=0;
+ $$('.card').forEach(c=>{c.hidden=!((!g||c.dataset.group===g)&&q.every(w=>c.dataset.find.includes(w)));if(!c.hidden)n++});
+ $$('section').forEach(s=>s.hidden=!s.querySelector('.card:not([hidden])'));$('#none').hidden=n>0}
+$('#q').oninput=filter;
+$$('.filters button').forEach(b=>b.onclick=()=>{g=b.dataset.g;$$('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));filter()});
+function route(){const [s,n]=location.hash.slice(1).split('/'),d=D.find(x=>x.slug===s),was=cur;cur=d||null;
+ $('#show').hidden=!d;$('#page').inert=!!d;document.body.style.overflow=d?'hidden':'';
+ if(!d){if(document.fullscreenElement)document.exitFullscreen();if(was&&back)back.focus();document.title='TechNext Presentations';return}
+ i=Math.min(d.n,Math.max(1,parseInt(n)||1));const e=$('#slide');e.style.backgroundImage=`url(decks/${d.slug}.webp)`;e.style.backgroundPosition=`0 ${(i-1)/(d.n-1)*100}%`;e.setAttribute('aria-label',`${d.title}, slide ${i} of ${d.n}`);
+ $('#pos').textContent=`${d.title} · ${i} / ${d.n}`;$('#prev').disabled=i===1;$('#next').disabled=i===d.n;document.title=d.title+' | TechNext';
+ if(!was)$('#close').focus()}
+function go(n){if(cur&&n>=1&&n<=cur.n){history.replaceState(null,'',`#${cur.slug}/${n}`);route()}}
+function shut(){history.replaceState(null,'',location.pathname+location.search);route()}
+function full(){document.fullscreenElement?document.exitFullscreen():$('#show').requestFullscreen?.()}
+$$('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>back=a));
+$('#prev').onclick=()=>go(i-1);$('#next').onclick=$('#slide').onclick=()=>go(i+1);$('#close').onclick=shut;$('#full').onclick=full;
+addEventListener('keydown',e=>{if(!cur||e.ctrlKey||e.metaKey||e.altKey)return;const k=e.key;
+ if(k===' '&&e.target.tagName==='BUTTON')return;
+ if(['ArrowRight','PageDown',' '].includes(k)){e.preventDefault();go(i+1)}else if(['ArrowLeft','PageUp'].includes(k)){e.preventDefault();go(i-1)}
+ else if(k==='Home')go(1);else if(k==='End')go(cur.n);else if(k==='Escape')shut();else if(k.toLowerCase()==='f')full()});
+$$('[data-share]').forEach(b=>b.onclick=async()=>{const u=location.href.split('#')[0]+'#'+b.dataset.share+'/1';
+ try{await navigator.clipboard.writeText(u);b.textContent='Copied'}catch{prompt('Copy this link',u)}setTimeout(()=>b.textContent='Copy link',1500)});
+addEventListener('hashchange',route);route();
+</script></body></html>
