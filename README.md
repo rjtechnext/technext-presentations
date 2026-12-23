@@ -22,3 +22,4 @@ All presentations in one page: open `index.html`, or the GitHub Pages link once 
 | --- | --- | --- |
 | BOF Spices and Flavours: project kickoff | 11 | [Open](decks/TechNext-BOF-Spices-and-Flavours-Project-Kickoff.pdf) |
 | HST Medical: project kickoff | 7 | [Open](decks/TechNext-HST-Medical-Project-Kickoff.pdf) |
+| Nagase Philippines: project kickoff | 11 | [Open](decks/TechNext-Nagase-Philippines-Project-Kickoff.pdf) |

@@ -37,10 +37,10 @@ footer{padding:24px 0 40px;color:#5a627a;font-size:14px}
 #ctl button:disabled{opacity:.4;cursor:default}
 </style></head><body>
 <div id="page"><header><div class="wrap"><a class="logo" href="https://technext.asia/">TechNext</a>
-<p class="eyebrow">presentations</p><h1>6 decks, ready to present.</h1>
+<p class="eyebrow">presentations</p><h1>7 decks, ready to present.</h1>
 <div class="hero"><p>Choose a deck and press Present. Use the arrow keys to move, F for full screen and Esc to come back here.</p>
-<div class="stats"><div><b>6</b><span>decks</span></div><div><b>52</b><span>slides</span></div></div></div></div></header>
-<main class="wrap"><div class="bar" role="search"><input id="q" type="search" placeholder="Search the decks" aria-label="Search the decks"><div class="filters"><button type="button" aria-pressed="true" data-g="">All <b>6</b></button><button type="button" aria-pressed="false" data-g="About TechNext">About TechNext <b>1</b></button><button type="button" aria-pressed="false" data-g="Odoo">Odoo <b>3</b></button><button type="button" aria-pressed="false" data-g="Client decks">Client decks <b>2</b></button></div></div>
+<div class="stats"><div><b>7</b><span>decks</span></div><div><b>63</b><span>slides</span></div></div></div></div></header>
+<main class="wrap"><div class="bar" role="search"><input id="q" type="search" placeholder="Search the decks" aria-label="Search the decks"><div class="filters"><button type="button" aria-pressed="true" data-g="">All <b>7</b></button><button type="button" aria-pressed="false" data-g="About TechNext">About TechNext <b>1</b></button><button type="button" aria-pressed="false" data-g="Odoo">Odoo <b>3</b></button><button type="button" aria-pressed="false" data-g="Client decks">Client decks <b>3</b></button></div></div>
 <section><h2>About TechNext</h2><p class="gd">Who we are and who we have worked for.</p><div class="grid">
 <article class="card" data-group="About TechNext" data-find="company profile (short) technext in five slides: who we are, the three things we do, our fourteen services and the clients we have helped. about technext odoo ai websites">
  <a class="cover" href="#company-profile-short/1" aria-label="Present Company profile (short)"><img src="decks/company-profile-short.webp" width="1600" height="900" alt="" loading="lazy"></a>
@@ -82,13 +82,19 @@ footer{padding:24px 0 40px;color:#5a627a;font-size:14px}
  <p class="tags"><span>Websites</span></p>
  <p class="acts"><a class="btn main" href="#hst-medical-kickoff/1">Present</a><a class="btn" href="decks/TechNext-HST-Medical-Project-Kickoff.pdf" target="_blank" rel="noopener">PDF</a><button class="btn" type="button" data-share="hst-medical-kickoff">Copy link</button></p></div>
 </article>
+<article class="card" data-group="Client decks" data-find="nagase philippines: project kickoff bir cas and e-invoicing powered by odoo: scope, milestones, team, communication plan, support and raci. client decks odoo bir">
+ <a class="cover" href="#nagase-kickoff/1" aria-label="Present Nagase Philippines: project kickoff"><img src="decks/nagase-kickoff.webp" width="1600" height="900" alt="" loading="lazy"></a>
+ <div class="body"><p class="n">11 slides</p><h3>Nagase Philippines: project kickoff</h3><p class="desc">BIR CAS and e-invoicing powered by Odoo: scope, milestones, team, communication plan, support and RACI.</p>
+ <p class="tags"><span>Odoo</span><span>BIR</span></p>
+ <p class="acts"><a class="btn main" href="#nagase-kickoff/1">Present</a><a class="btn" href="decks/TechNext-Nagase-Philippines-Project-Kickoff.pdf" target="_blank" rel="noopener">PDF</a><button class="btn" type="button" data-share="nagase-kickoff">Copy link</button></p></div>
+</article>
 </div></section>
 <p id="none" role="status" hidden>No deck matches. Try another word or choose All.</p></main>
 <footer class="wrap">TechNext · technext.asia</footer></div>
 <div id="show" role="dialog" aria-modal="true" aria-label="Presentation" hidden><div id="stage"><div id="slide" role="img"></div></div>
 <div id="ctl"><span id="pos" aria-live="polite"></span><button id="prev" type="button">Previous</button><button id="next" type="button">Next</button><button id="full" type="button">Full screen</button><button id="close" type="button">Close</button></div></div>
 <script>
-const D=[{"slug": "company-profile-short", "title": "Company profile (short)", "n": 5}, {"slug": "what-is-odoo", "title": "What is Odoo?", "n": 8}, {"slug": "odoo-accounting", "title": "Odoo Accounting", "n": 13}, {"slug": "bir-cas-process", "title": "BIR CAS registration process", "n": 8}, {"slug": "bof-kickoff", "title": "BOF Spices and Flavours: project kickoff", "n": 11}, {"slug": "hst-medical-kickoff", "title": "HST Medical: project kickoff", "n": 7}],$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const D=[{"slug": "company-profile-short", "title": "Company profile (short)", "n": 5}, {"slug": "what-is-odoo", "title": "What is Odoo?", "n": 8}, {"slug": "odoo-accounting", "title": "Odoo Accounting", "n": 13}, {"slug": "bir-cas-process", "title": "BIR CAS registration process", "n": 8}, {"slug": "bof-kickoff", "title": "BOF Spices and Flavours: project kickoff", "n": 11}, {"slug": "hst-medical-kickoff", "title": "HST Medical: project kickoff", "n": 7}, {"slug": "nagase-kickoff", "title": "Nagase Philippines: project kickoff", "n": 11}],$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 let g='',cur=null,i=1,back=null;
 function filter(){const q=$('#q').value.trim().toLowerCase().split(/\s+/);let n=0;
  $$('.card').forEach(c=>{c.hidden=!((!g||c.dataset.group===g)&&q.every(w=>c.dataset.find.includes(w)));if(!c.hidden)n++});
